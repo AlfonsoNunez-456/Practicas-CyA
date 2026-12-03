@@ -93,14 +93,15 @@ void GestorCambio::InicializarCandidatos() {
                         {1000, "10€"},
                         {500, "5€"}});
   }
-  candidatos_.insert(candidatos_.end(), {{200, "2€"},
-                                         {100, "1€"},
-                                         {50, "50¢"},
-                                         {20, "20¢"},
-                                         {10, "10¢"},
-                                         {5, "5¢"},
-                                         {2, "2¢"},
-                                         {1, "1¢"}});
+  candidatos_.insert(candidatos_.end(), 
+                      {{200, "2€"},
+                      {100, "1€"},
+                      {50, "50¢"},
+                      {20, "20¢"},
+                      {10, "10¢"},
+                      {5, "5¢"},
+                      {2, "2¢"},
+                      {1, "1¢"}});
 }
 
 int GestorCambio::EurosACentimos(double euros) {
